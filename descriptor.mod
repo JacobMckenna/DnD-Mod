@@ -10,10 +10,11 @@ tags={
 	"Ideologies"
 }
 name="dndmod"
-supported_version="1.16.*"
+supported_version="1.19.*"
 
 replace_path="history/states"
 replace_path="history/countries"
 replace_path="map/strategicregions"
 replace_path="map/supplyareas"
 replace_path = "gfx/loadingscreens"
+replace_path = "common/ai_strategy"
