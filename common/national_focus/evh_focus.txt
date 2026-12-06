@@ -1,0 +1,390 @@
+focus_tree = {
+    id = evh_focus
+    country = {
+        factor = 0
+        modifier = { add = 10 tag = EVH }
+    }
+    default = no
+
+    ########################################################
+    # ROOT
+    ########################################################
+    focus = {
+        id = evh_village_square
+        icon = GFX_evh_village_square
+        x = 10
+        y = 0
+        cost = 1
+        ai_will_do = { factor = 10 }
+        completion_reward = {
+            add_political_power = 50
+            add_stability = 0.05
+        }
+    }
+
+    ########################################################
+    # BRANCH 1: THE GREEN INDUSTRY  (left side, x = 3..7)
+    ########################################################
+    focus = {
+        id = evh_sawmill_charter
+        icon = GFX_evh_sawmill_charter
+        search_filters = { FOCUS_FILTER_INDUSTRY }
+        prerequisite = { focus = evh_village_square }
+        x = 5
+        y = 1
+        cost = 4
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            add_ideas = evh_hollow_sawmills
+            capital_scope = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+            }
+        }
+    }
+    focus = {
+        id = evh_forest_roads
+        icon = GFX_evh_forest_roads
+        search_filters = { FOCUS_FILTER_INDUSTRY }
+        prerequisite = { focus = evh_sawmill_charter }
+        x = 3
+        y = 2
+        cost = 4
+        ai_will_do = { factor = 3 }
+        completion_reward = {
+            add_ideas = evh_forest_roads
+            capital_scope = {
+                add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+            }
+        }
+    }
+    focus = {
+        id = evh_timber_boom
+        icon = GFX_evh_timber_boom
+        search_filters = { FOCUS_FILTER_INDUSTRY }
+        prerequisite = { focus = evh_sawmill_charter }
+        x = 7
+        y = 2
+        cost = 5
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            add_ideas = evh_timber_boom
+            capital_scope = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+            }
+        }
+    }
+    focus = {
+        id = evh_woodsmens_militia
+        icon = GFX_evh_woodsmens_militia
+        prerequisite = { focus = evh_forest_roads }
+        x = 3
+        y = 3
+        cost = 4
+        ai_will_do = { factor = 3 }
+        completion_reward = {
+            add_ideas = evh_woodsmens_militia
+            army_experience = 20
+        }
+    }
+    focus = {
+        id = evh_reclaim_the_clearings
+        icon = GFX_evh_reclaim_the_clearings
+        search_filters = { FOCUS_FILTER_INDUSTRY }
+        prerequisite = { focus = evh_timber_boom }
+        x = 7
+        y = 3
+        cost = 4
+        ai_will_do = { factor = 3 }
+        completion_reward = {
+            # Unlocks the "Reclaim a Clearing" decision (turn bad land into good land)
+            set_country_flag = evh_reclaim_unlocked
+            add_political_power = 25
+        }
+    }
+    focus = {
+        id = evh_ironbark_ambush
+        icon = GFX_evh_ironbark_ambush
+        prerequisite = { focus = evh_woodsmens_militia }
+        x = 3
+        y = 4
+        cost = 5
+        ai_will_do = { factor = 2 }
+        completion_reward = {
+            swap_ideas = { remove_idea = evh_woodsmens_militia add_idea = evh_ironbark_ambush }
+            army_experience = 25
+        }
+    }
+    focus = {
+        id = evh_greenwood_industry
+        icon = GFX_evh_greenwood_industry
+        search_filters = { FOCUS_FILTER_INDUSTRY }
+        prerequisite = { focus = evh_reclaim_the_clearings }
+        x = 7
+        y = 4
+        cost = 6
+        ai_will_do = { factor = 4 }
+        completion_reward = {
+            swap_ideas = { remove_idea = evh_timber_boom add_idea = evh_greenwood_industry }
+            capital_scope = {
+                add_extra_state_shared_building_slots = 2
+                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+            }
+        }
+    }
+    focus = {
+        id = evh_forest_sovereignty
+        icon = GFX_evh_forest_sovereignty
+        prerequisite = { focus = evh_ironbark_ambush focus = evh_greenwood_industry }
+        x = 5
+        y = 5
+        cost = 6
+        ai_will_do = { factor = 3 }
+        completion_reward = {
+            add_ideas = evh_masters_of_the_hollow
+            add_stability = 0.05
+        }
+    }
+
+    ########################################################
+    # BRANCH 2: THE VILLAGE VOTE  (centre, x = 8..12)
+    ########################################################
+    focus = {
+        id = evh_call_the_vote
+        icon = GFX_evh_call_the_vote
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        prerequisite = { focus = evh_village_square }
+        x = 10
+        y = 1
+        cost = 2
+        ai_will_do = { factor = 6 }
+        completion_reward = {
+            set_country_flag = evh_first_election_held
+            country_event = { id = evh_election.1 }
+        }
+    }
+    # --- What the winner does with their term ---
+    focus = {
+        id = evh_griswold_charter
+        icon = GFX_evh_griswold_charter
+        search_filters = { FOCUS_FILTER_INDUSTRY }
+        prerequisite = { focus = evh_call_the_vote }
+        available = { has_country_flag = evh_governor_griswold }
+        x = 8
+        y = 2
+        cost = 4
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            add_ideas = evh_griswold_charter
+            capital_scope = {
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+            }
+        }
+    }
+    focus = {
+        id = evh_malachi_circle
+        icon = GFX_evh_malachi_circle
+        search_filters = { FOCUS_FILTER_RESEARCH }
+        prerequisite = { focus = evh_call_the_vote }
+        available = { has_country_flag = evh_governor_malachi }
+        x = 10
+        y = 2
+        cost = 4
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            add_ideas = evh_circle_of_keepers
+        }
+    }
+    focus = {
+        id = evh_fairweather_ledger
+        icon = GFX_evh_fairweather_ledger
+        search_filters = { FOCUS_FILTER_STABILITY }
+        prerequisite = { focus = evh_call_the_vote }
+        available = { has_country_flag = evh_governor_fairweather }
+        x = 12
+        y = 2
+        cost = 4
+        ai_will_do = { factor = 5 }
+        completion_reward = {
+            add_ideas = evh_open_ledger
+        }
+    }
+    focus = {
+        id = evh_griswold_old_guard
+        icon = GFX_evh_griswold_old_guard
+        prerequisite = { focus = evh_griswold_charter }
+        available = { has_country_flag = evh_governor_griswold }
+        x = 8
+        y = 3
+        cost = 4
+        ai_will_do = { factor = 3 }
+        completion_reward = {
+            add_ideas = evh_old_guard_musters
+            army_experience = 25
+        }
+    }
+    focus = {
+        id = evh_malachi_lantern
+        icon = GFX_evh_malachi_lantern
+        search_filters = { FOCUS_FILTER_RESEARCH }
+        prerequisite = { focus = evh_malachi_circle }
+        available = { has_country_flag = evh_governor_malachi }
+        x = 10
+        y = 3
+        cost = 4
+        ai_will_do = { factor = 3 }
+        completion_reward = {
+            add_ideas = evh_keepers_lantern
+            # Malachi's route: the mystery branch cooldown is shorter
+            set_country_flag = evh_fast_mystery
+        }
+    }
+    focus = {
+        id = evh_fairweather_retires
+        icon = GFX_evh_fairweather_retires
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        prerequisite = { focus = evh_fairweather_ledger }
+        available = { has_country_flag = evh_governor_fairweather }
+        x = 12
+        y = 3
+        cost = 3
+        ai_will_do = { factor = 3 }
+        completion_reward = {
+            country_event = { id = evh_finn.1 }
+        }
+    }
+    focus = {
+        id = evh_finn_new_generation
+        icon = GFX_evh_finn_new_generation
+        search_filters = { FOCUS_FILTER_POLITICAL }
+        prerequisite = { focus = evh_fairweather_retires }
+        available = { has_country_flag = evh_governor_finn }
+        x = 12
+        y = 4
+        cost = 4
+        ai_will_do = { factor = 3 }
+        completion_reward = {
+            add_ideas = evh_new_generation
+        }
+    }
+
+    ########################################################
+    # BRANCH 3: THE MIST MYSTERY  (right side, x = 14..20)
+    # Each step fires a discovery event with a lasting choice,
+    # then the village needs time to settle (cooldown flag).
+    ########################################################
+    focus = {
+        id = evh_chart_the_mist
+        icon = GFX_evh_chart_the_mist
+        search_filters = { FOCUS_FILTER_RESEARCH }
+        prerequisite = { focus = evh_village_square }
+        x = 17
+        y = 1
+        cost = 2
+        ai_will_do = { factor = 4 }
+        completion_reward = {
+            evh_start_mist_cooldown = yes
+            country_event = { id = evh_mist.1 }
+        }
+    }
+    focus = {
+        id = evh_stopped_clocks
+        icon = GFX_evh_stopped_clocks
+        search_filters = { FOCUS_FILTER_RESEARCH }
+        prerequisite = { focus = evh_chart_the_mist }
+        available = { custom_trigger_tooltip = { tooltip = evh_mist_cooldown_tt NOT = { has_country_flag = evh_mist_cooldown } } }
+        x = 17
+        y = 2
+        cost = 2
+        ai_will_do = { factor = 4 }
+        completion_reward = {
+            evh_start_mist_cooldown = yes
+            country_event = { id = evh_mist.2 }
+        }
+    }
+    focus = {
+        id = evh_echoes
+        icon = GFX_evh_echoes
+        search_filters = { FOCUS_FILTER_RESEARCH }
+        prerequisite = { focus = evh_stopped_clocks }
+        available = { custom_trigger_tooltip = { tooltip = evh_mist_cooldown_tt NOT = { has_country_flag = evh_mist_cooldown } } }
+        x = 17
+        y = 3
+        cost = 2
+        ai_will_do = { factor = 4 }
+        completion_reward = {
+            evh_start_mist_cooldown = yes
+            country_event = { id = evh_mist.3 }
+        }
+    }
+    focus = {
+        id = evh_heartwood
+        icon = GFX_evh_heartwood
+        search_filters = { FOCUS_FILTER_RESEARCH }
+        prerequisite = { focus = evh_echoes }
+        available = { custom_trigger_tooltip = { tooltip = evh_mist_cooldown_tt NOT = { has_country_flag = evh_mist_cooldown } } }
+        x = 17
+        y = 4
+        cost = 2
+        ai_will_do = { factor = 4 }
+        completion_reward = {
+            evh_start_mist_cooldown = yes
+            country_event = { id = evh_mist.4 }
+        }
+    }
+    focus = {
+        id = evh_founders_secret
+        icon = GFX_evh_founders_secret
+        search_filters = { FOCUS_FILTER_RESEARCH }
+        prerequisite = { focus = evh_heartwood }
+        available = { custom_trigger_tooltip = { tooltip = evh_mist_cooldown_tt NOT = { has_country_flag = evh_mist_cooldown } } }
+        x = 17
+        y = 5
+        cost = 2
+        ai_will_do = { factor = 4 }
+        completion_reward = {
+            evh_start_mist_cooldown = yes
+            country_event = { id = evh_mist.5 }
+        }
+    }
+    # --- The final choice: pick ONE ---
+    focus = {
+        id = evh_mend_time
+        icon = GFX_evh_mend_time
+        search_filters = { FOCUS_FILTER_STABILITY }
+        prerequisite = { focus = evh_founders_secret }
+        mutually_exclusive = { focus = evh_embrace_mist focus = evh_seal_hollow }
+        available = { custom_trigger_tooltip = { tooltip = evh_mist_cooldown_tt NOT = { has_country_flag = evh_mist_cooldown } } }
+        x = 14
+        y = 6
+        cost = 4
+        ai_will_do = { factor = 3 }
+        completion_reward = { country_event = { id = evh_mist.6 } }
+    }
+    focus = {
+        id = evh_embrace_mist
+        icon = GFX_evh_embrace_mist
+        search_filters = { FOCUS_FILTER_RESEARCH }
+        prerequisite = { focus = evh_founders_secret }
+        mutually_exclusive = { focus = evh_mend_time focus = evh_seal_hollow }
+        available = { custom_trigger_tooltip = { tooltip = evh_mist_cooldown_tt NOT = { has_country_flag = evh_mist_cooldown } } }
+        x = 17
+        y = 6
+        cost = 4
+        ai_will_do = { factor = 2 }
+        completion_reward = { country_event = { id = evh_mist.7 } }
+    }
+    focus = {
+        id = evh_seal_hollow
+        icon = GFX_evh_seal_hollow
+        prerequisite = { focus = evh_founders_secret }
+        mutually_exclusive = { focus = evh_mend_time focus = evh_embrace_mist }
+        available = { custom_trigger_tooltip = { tooltip = evh_mist_cooldown_tt NOT = { has_country_flag = evh_mist_cooldown } } }
+        x = 20
+        y = 6
+        cost = 4
+        ai_will_do = { factor = 2 }
+        completion_reward = { country_event = { id = evh_mist.8 } }
+    }
+}

@@ -1,0 +1,18 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_trait_evh_head_forester"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_evh_mistwatcher"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_evh_village_elder"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_trait_evh_restless_heir"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+}

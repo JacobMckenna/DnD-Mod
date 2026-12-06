@@ -2,3 +2,8 @@ TST = {
 	color = rgb { 57 113 228 }
 	color_ui = rgb { 74 147 255 }
 }
+
+EVH = {
+	color = rgb { 34 110 60 }
+	color_ui = rgb { 90 170 100 }
+}

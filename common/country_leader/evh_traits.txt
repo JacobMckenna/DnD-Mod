@@ -1,0 +1,18 @@
+leader_traits = {
+	evh_head_forester = {
+		random = no
+		industrial_capacity_factory = 0.05
+	}
+	evh_mistwatcher = {
+		random = no
+		research_speed_factor = 0.05
+	}
+	evh_village_elder = {
+		random = no
+		stability_factor = 0.05
+	}
+	evh_restless_heir = {
+		random = no
+		political_power_factor = 0.05
+	}
+}

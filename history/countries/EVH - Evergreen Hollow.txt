@@ -1,0 +1,44 @@
+##############################################################
+# SETUP STEP: change "capital" to the state ID of Evergreen Hollow
+# (see README.md for how to pick/make a state for it).
+##############################################################
+capital = 1
+
+oob = "EVH_1936"
+
+set_research_slots = 2
+set_stability = 0.60
+set_war_support = 0.30
+
+set_technology = {
+	infantry_weapons = 1
+	tech_support = 1
+	tech_engineers = 1
+}
+
+set_politics = {
+	ruling_party = democratic
+	last_election = "1933.11.7"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 85
+	fascism = 0
+	communism = 5
+	neutrality = 10
+}
+
+add_ideas = {
+	evh_time_mist
+	evh_village_democracy
+	evh_lumberjack_tradition
+	evh_gov_griswold
+}
+set_country_flag = evh_governor_griswold
+
+# Griswold is the sitting governor at game start (change here if you prefer a different start)
+promote_character = EVH_griswold
+
+recruit_character = EVH_head_forester
+

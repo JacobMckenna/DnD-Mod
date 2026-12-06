@@ -10,6 +10,10 @@ state={
 			arms_factory = 4
 			industrial_complex = 4
 		}
+		owner = EVH
+		add_core_of = EVH
+
+		# victory_points = { 9904 40 } #Rome
 	}
 
 	manpower=8445

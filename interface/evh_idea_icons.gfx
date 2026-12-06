@@ -1,0 +1,138 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_idea_evh_time_mist"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_village_democracy"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_lumberjack_tradition"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_gov_griswold"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_gov_malachi"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_gov_fairweather"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_gov_finn"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_hollow_sawmills"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_forest_roads"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_timber_boom"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_greenwood_industry"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_woodsmens_militia"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_ironbark_ambush"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_masters_of_the_hollow"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_griswold_charter"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_old_guard_musters"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_circle_of_keepers"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_keepers_lantern"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_open_ledger"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_new_generation"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_ledger_keepers"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_rope_and_ribbons"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_clockwork_workshop"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_hourless_village"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_heeding_the_echoes"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_shuttered_windows"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_heartwood_tenders"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_heartwood_harvest"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_open_founders_charter"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_elders_silence"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_ashes_of_the_charter"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_time_mended"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_mistwalkers"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+	SpriteType = {
+		name = "GFX_idea_evh_sealed_hollow"
+		texturefile = "gfx/interface/goals/goal_unknown.dds"
+	}
+}

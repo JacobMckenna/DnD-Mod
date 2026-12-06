@@ -1,0 +1,8 @@
+evh_forestry_decisions = {
+	icon = generic_industry
+	allowed = { original_tag = EVH }
+}
+evh_village_decisions = {
+	icon = generic_political_actions
+	allowed = { original_tag = EVH }
+}

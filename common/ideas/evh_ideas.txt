@@ -1,0 +1,262 @@
+ideas = {
+    country = {
+        evh_time_mist = {
+            removal_cost = -1
+            modifier = {
+                stability_factor = -0.05
+                production_speed_buildings_factor = -0.1
+                research_speed_factor = -0.05
+                political_power_factor = -0.05
+            }
+        }
+        evh_village_democracy = {
+            removal_cost = -1
+            modifier = {
+                stability_factor = 0.05
+                political_power_factor = 0.1
+                democratic_drift = 0.05
+            }
+        }
+        evh_lumberjack_tradition = {
+            removal_cost = -1
+            modifier = {
+                production_speed_buildings_factor = 0.05
+                forest_attack_factor = 0.1
+                forest_defence_factor = 0.1
+                forest_movement_factor = 0.1
+            }
+        }
+        evh_gov_griswold = {
+            removal_cost = -1
+            modifier = {
+                production_speed_buildings_factor = 0.1
+                research_speed_factor = -0.05
+            }
+        }
+        evh_gov_malachi = {
+            removal_cost = -1
+            modifier = {
+                research_speed_factor = 0.1
+                production_speed_buildings_factor = -0.05
+            }
+        }
+        evh_gov_fairweather = {
+            removal_cost = -1
+            modifier = {
+                stability_factor = 0.1
+                political_power_factor = 0.05
+                war_support_factor = -0.05
+            }
+        }
+        evh_gov_finn = {
+            removal_cost = -1
+            modifier = {
+                research_speed_factor = 0.05
+                political_power_factor = 0.1
+                stability_factor = -0.03
+            }
+        }
+        evh_hollow_sawmills = {
+            removal_cost = -1
+            modifier = {
+                production_speed_buildings_factor = 0.1
+                consumer_goods_factor = -0.03
+            }
+        }
+        evh_forest_roads = {
+            removal_cost = -1
+            modifier = {
+                army_speed_factor = 0.05
+                forest_movement_factor = 0.15
+            }
+        }
+        evh_timber_boom = {
+            removal_cost = -1
+            modifier = {
+                industrial_capacity_factory = 0.1
+                consumer_goods_factor = -0.03
+            }
+        }
+        evh_greenwood_industry = {
+            removal_cost = -1
+            modifier = {
+                industrial_capacity_factory = 0.15
+                production_speed_buildings_factor = 0.1
+                consumer_goods_factor = -0.03
+            }
+        }
+        evh_woodsmens_militia = {
+            removal_cost = -1
+            modifier = {
+                forest_attack_factor = 0.1
+                forest_defence_factor = 0.1
+            }
+        }
+        evh_ironbark_ambush = {
+            removal_cost = -1
+            modifier = {
+                forest_attack_factor = 0.2
+                forest_defence_factor = 0.2
+                army_defence_factor = 0.05
+                dig_in_speed_factor = 0.1
+            }
+        }
+        evh_masters_of_the_hollow = {
+            removal_cost = -1
+            modifier = {
+                stability_factor = 0.05
+                forest_attack_factor = 0.1
+                forest_defence_factor = 0.1
+                industrial_capacity_factory = 0.05
+                production_speed_buildings_factor = 0.05
+            }
+        }
+        evh_griswold_charter = {
+            removal_cost = -1
+            modifier = {
+                industrial_capacity_factory = 0.05
+                production_speed_buildings_factor = 0.05
+            }
+        }
+        evh_old_guard_musters = {
+            removal_cost = -1
+            modifier = {
+                army_defence_factor = 0.05
+                experience_gain_army_factor = 0.1
+                forest_defence_factor = 0.1
+            }
+        }
+        evh_circle_of_keepers = {
+            removal_cost = -1
+            modifier = {
+                research_speed_factor = 0.1
+                political_power_factor = 0.05
+            }
+        }
+        evh_keepers_lantern = {
+            removal_cost = -1
+            modifier = {
+                stability_factor = 0.05
+                research_speed_factor = 0.05
+            }
+        }
+        evh_open_ledger = {
+            removal_cost = -1
+            modifier = {
+                stability_factor = 0.05
+                political_power_factor = 0.1
+            }
+        }
+        evh_new_generation = {
+            removal_cost = -1
+            modifier = {
+                research_speed_factor = 0.1
+                war_support_factor = 0.1
+                experience_gain_army_factor = 0.1
+            }
+        }
+        evh_ledger_keepers = {
+            removal_cost = -1
+            modifier = {
+                research_speed_factor = 0.05
+                stability_factor = 0.03
+            }
+        }
+        evh_rope_and_ribbons = {
+            removal_cost = -1
+            modifier = {
+                army_speed_factor = 0.05
+                stability_factor = 0.05
+            }
+        }
+        evh_clockwork_workshop = {
+            removal_cost = -1
+            modifier = {
+                production_speed_buildings_factor = 0.1
+            }
+        }
+        evh_hourless_village = {
+            removal_cost = -1
+            modifier = {
+                political_power_factor = 0.1
+                stability_factor = 0.03
+            }
+        }
+        evh_heeding_the_echoes = {
+            removal_cost = -1
+            modifier = {
+                research_speed_factor = 0.05
+                political_power_factor = 0.1
+            }
+        }
+        evh_shuttered_windows = {
+            removal_cost = -1
+            modifier = {
+                stability_factor = 0.1
+                political_power_factor = -0.05
+            }
+        }
+        evh_heartwood_tenders = {
+            removal_cost = -1
+            modifier = {
+                stability_factor = 0.08
+                forest_defence_factor = 0.1
+            }
+        }
+        evh_heartwood_harvest = {
+            removal_cost = -1
+            modifier = {
+                industrial_capacity_factory = 0.15
+                stability_factor = -0.05
+            }
+        }
+        evh_open_founders_charter = {
+            removal_cost = -1
+            modifier = {
+                stability_factor = 0.1
+                political_power_factor = 0.05
+            }
+        }
+        evh_elders_silence = {
+            removal_cost = -1
+            modifier = {
+                political_power_factor = 0.15
+                stability_factor = -0.05
+            }
+        }
+        evh_ashes_of_the_charter = {
+            removal_cost = -1
+            modifier = {
+                war_support_factor = 0.1
+                stability_factor = -0.1
+            }
+        }
+        evh_time_mended = {
+            removal_cost = -1
+            modifier = {
+                stability_factor = 0.15
+                political_power_factor = 0.1
+                production_speed_buildings_factor = 0.1
+                research_speed_factor = 0.1
+            }
+        }
+        evh_mistwalkers = {
+            removal_cost = -1
+            modifier = {
+                research_speed_factor = 0.15
+                army_speed_factor = 0.15
+                forest_movement_factor = 0.15
+                stability_factor = -0.05
+            }
+        }
+        evh_sealed_hollow = {
+            removal_cost = -1
+            modifier = {
+                stability_factor = 0.1
+                army_defence_factor = 0.15
+                forest_defence_factor = 0.25
+                political_power_factor = -0.1
+            }
+        }
+    }
+}

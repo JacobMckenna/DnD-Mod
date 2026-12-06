@@ -1,0 +1,257 @@
+add_namespace = evh_election
+add_namespace = evh_finn
+add_namespace = evh_mist
+add_namespace = evh_flavor
+
+country_event = {
+    id = evh_election.1
+    title = evh_election.1.t
+    desc = evh_election.1.d
+    picture = GFX_report_event_generic_read_write
+    is_triggered_only = yes
+    option = {
+        name = evh_election.1.a
+        evh_clear_governor_state = yes
+        set_country_flag = evh_governor_griswold
+        add_ideas = evh_gov_griswold
+        promote_character = EVH_griswold
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = evh_election.1.b
+        evh_clear_governor_state = yes
+        set_country_flag = evh_governor_malachi
+        add_ideas = evh_gov_malachi
+        promote_character = EVH_malachi
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = evh_election.1.c
+        evh_clear_governor_state = yes
+        set_country_flag = evh_governor_fairweather
+        add_ideas = evh_gov_fairweather
+        promote_character = EVH_fairweather
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = evh_election.1.d
+        trigger = { has_country_flag = evh_finn_eligible }
+        evh_clear_governor_state = yes
+        set_country_flag = evh_governor_finn
+        add_ideas = evh_gov_finn
+        promote_character = EVH_finn
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = evh_finn.1
+    title = evh_finn.1.t
+    desc = evh_finn.1.d
+    picture = GFX_report_event_generic_read_write
+    is_triggered_only = yes
+    option = {
+        name = evh_finn.1.a
+        evh_clear_governor_state = yes
+        set_country_flag = evh_finn_eligible
+        set_country_flag = evh_governor_finn
+        add_ideas = evh_gov_finn
+        promote_character = EVH_finn
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = evh_finn.1.b
+        set_country_flag = evh_finn_eligible
+        add_political_power = 25
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = evh_mist.1
+    title = evh_mist.1.t
+    desc = evh_mist.1.d
+    picture = GFX_report_event_generic_read_write
+    is_triggered_only = yes
+    option = {
+        name = evh_mist.1.a
+        add_ideas = evh_ledger_keepers
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = evh_mist.1.b
+        add_ideas = evh_rope_and_ribbons
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = evh_mist.2
+    title = evh_mist.2.t
+    desc = evh_mist.2.d
+    picture = GFX_report_event_generic_read_write
+    is_triggered_only = yes
+    option = {
+        name = evh_mist.2.a
+        add_ideas = evh_clockwork_workshop
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = evh_mist.2.b
+        add_ideas = evh_hourless_village
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = evh_mist.3
+    title = evh_mist.3.t
+    desc = evh_mist.3.d
+    picture = GFX_report_event_generic_read_write
+    is_triggered_only = yes
+    option = {
+        name = evh_mist.3.a
+        add_ideas = evh_heeding_the_echoes
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = evh_mist.3.b
+        add_ideas = evh_shuttered_windows
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = evh_mist.4
+    title = evh_mist.4.t
+    desc = evh_mist.4.d
+    picture = GFX_report_event_generic_read_write
+    is_triggered_only = yes
+    option = {
+        name = evh_mist.4.a
+        add_ideas = evh_heartwood_tenders
+        set_country_flag = evh_heartwood_tended
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = evh_mist.4.b
+        add_ideas = evh_heartwood_harvest
+        set_country_flag = evh_heartwood_harvested
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = evh_mist.5
+    title = evh_mist.5.t
+    desc = evh_mist.5.d
+    picture = GFX_report_event_generic_read_write
+    is_triggered_only = yes
+    option = {
+        name = evh_mist.5.a
+        add_ideas = evh_open_founders_charter
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = evh_mist.5.b
+        add_ideas = evh_elders_silence
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = evh_mist.5.c
+        add_ideas = evh_ashes_of_the_charter
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = evh_mist.6
+    title = evh_mist.6.t
+    desc = evh_mist.6.d
+    picture = GFX_report_event_generic_read_write
+    is_triggered_only = yes
+    option = {
+        name = evh_mist.6.a
+        remove_ideas = evh_time_mist
+        set_country_flag = evh_mist_resolved
+        clr_country_flag = evh_mist_cooldown
+        add_ideas = evh_time_mended
+        add_stability = 0.10
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = evh_mist.7
+    title = evh_mist.7.t
+    desc = evh_mist.7.d
+    picture = GFX_report_event_generic_read_write
+    is_triggered_only = yes
+    option = {
+        name = evh_mist.7.a
+        remove_ideas = evh_time_mist
+        set_country_flag = evh_mist_resolved
+        clr_country_flag = evh_mist_cooldown
+        add_ideas = evh_mistwalkers
+        add_research_slot = 1
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = evh_mist.8
+    title = evh_mist.8.t
+    desc = evh_mist.8.d
+    picture = GFX_report_event_generic_read_write
+    is_triggered_only = yes
+    option = {
+        name = evh_mist.8.a
+        remove_ideas = evh_time_mist
+        set_country_flag = evh_mist_resolved
+        clr_country_flag = evh_mist_cooldown
+        add_ideas = evh_sealed_hollow
+        add_stability = 0.05
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = evh_flavor.1
+    title = evh_flavor.1.t
+    desc = evh_flavor.1.d
+    picture = GFX_report_event_generic_read_write
+    trigger = { tag = EVH NOT = { has_country_flag = evh_mist_resolved } }
+    mean_time_to_happen = { days = 75 }
+    option = {
+        name = evh_flavor.1.a
+        add_political_power = 25
+        add_stability = -0.02
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = evh_flavor.1.b
+        add_political_power = -25
+        add_stability = 0.03
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = evh_flavor.2
+    title = evh_flavor.2.t
+    desc = evh_flavor.2.d
+    picture = GFX_report_event_generic_read_write
+    trigger = { tag = EVH has_completed_focus = evh_sawmill_charter NOT = { has_country_flag = evh_mist_resolved } }
+    mean_time_to_happen = { days = 110 }
+    option = {
+        name = evh_flavor.2.a
+        capital_scope = { add_building_construction = { type = infrastructure level = 1 instant_build = yes } }
+        ai_chance = { factor = 1 }
+    }
+    option = {
+        name = evh_flavor.2.b
+        add_stability = 0.03
+        add_political_power = 15
+        ai_chance = { factor = 1 }
+    }
+}

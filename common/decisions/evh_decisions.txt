@@ -1,0 +1,46 @@
+evh_forestry_decisions = {
+
+	# Turn a poor tile into a great one: each clearing adds a slot, a factory and a road.
+	evh_reclaim_a_clearing = {
+		cost = 25
+		days_re_enable = 30
+		visible = { has_country_flag = evh_reclaim_unlocked }
+		available = { check_variable = { evh_reclaimed < 5 } }
+		complete_effect = {
+			add_to_variable = { evh_reclaimed = 1 }
+			capital_scope = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+				add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+			}
+		}
+		ai_will_do = { factor = 3 }
+	}
+
+	# Short-term timber push.
+	evh_timber_quota = {
+		cost = 30
+		days_remove = 60
+		days_re_enable = 90
+		visible = { has_completed_focus = evh_sawmill_charter }
+		modifier = {
+			production_speed_buildings_factor = 0.15
+			industrial_capacity_factory = 0.05
+			consumer_goods_factor = 0.05
+		}
+		complete_effect = { add_stability = -0.02 }
+		ai_will_do = { factor = 2 }
+	}
+}
+
+evh_village_decisions = {
+
+	# Re-run the election. Finn is on the ballot once he has been unlocked.
+	evh_call_village_meeting = {
+		cost = 50
+		days_re_enable = 365
+		visible = { has_completed_focus = evh_call_the_vote }
+		complete_effect = { country_event = { id = evh_election.1 } }
+		ai_will_do = { factor = 0 }
+	}
+}

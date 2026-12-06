@@ -1,0 +1,23 @@
+# Starts the "wait between discoveries" timer for the mist branch.
+# Malachi's Lantern (evh_fast_mystery) halves the wait.
+evh_start_mist_cooldown = {
+    if = {
+        limit = { has_country_flag = evh_fast_mystery }
+        set_country_flag = { flag = evh_mist_cooldown days = 30 }
+    }
+    else = {
+        set_country_flag = { flag = evh_mist_cooldown days = 60 }
+    }
+}
+
+# Wipes the previous governor's mandate and flags before a new one is installed.
+evh_clear_governor_state = {
+    remove_ideas = evh_gov_griswold
+    remove_ideas = evh_gov_malachi
+    remove_ideas = evh_gov_fairweather
+    remove_ideas = evh_gov_finn
+    clr_country_flag = evh_governor_griswold
+    clr_country_flag = evh_governor_malachi
+    clr_country_flag = evh_governor_fairweather
+    clr_country_flag = evh_governor_finn
+}

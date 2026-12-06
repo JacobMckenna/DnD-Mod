@@ -1,0 +1,26 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_evh_portrait_griswold"
+		texturefile = "gfx/leaders/Europe/Portrait_Europe_Generic_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_evh_portrait_malachi"
+		texturefile = "gfx/leaders/Europe/Portrait_Europe_Generic_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_evh_portrait_fairweather"
+		texturefile = "gfx/leaders/Europe/Portrait_Europe_Generic_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_evh_portrait_finn"
+		texturefile = "gfx/leaders/Europe/Portrait_Europe_Generic_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_evh_portrait_griswold_small"
+		texturefile = "gfx/leaders/Europe/Portrait_Europe_Generic_land_1.dds"
+	}
+	SpriteType = {
+		name = "GFX_evh_portrait_forester_small"
+		texturefile = "gfx/leaders/Europe/Portrait_Europe_Generic_land_1.dds"
+	}
+}

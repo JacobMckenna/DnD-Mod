@@ -1,0 +1,91 @@
+characters = {
+
+	# ------------------------------------------------------------
+	# GRISWOLD: Head Forester. Pragmatic, industrial, stubborn.
+	# ------------------------------------------------------------
+	EVH_griswold = {
+		name = EVH_griswold
+		portraits = {
+			civilian = { large = GFX_evh_portrait_griswold }
+			army = { small = GFX_evh_portrait_griswold_small }
+		}
+		country_leader = {
+			ideology = conservatism
+			traits = { evh_head_forester }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+		corps_commander = {
+			skill = 3
+			attack_skill = 3
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 4
+		}
+	}
+
+	# ------------------------------------------------------------
+	# MALACHI: Mistwatcher. Scholarly, patient, a bit eerie.
+	# ------------------------------------------------------------
+	EVH_malachi = {
+		name = EVH_malachi
+		portraits = {
+			civilian = { large = GFX_evh_portrait_malachi }
+		}
+		country_leader = {
+			ideology = socialism
+			traits = { evh_mistwatcher }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+	# ------------------------------------------------------------
+	# FAIRWEATHER: the village's steady elder.
+	# ------------------------------------------------------------
+	EVH_fairweather = {
+		name = EVH_fairweather
+		portraits = {
+			civilian = { large = GFX_evh_portrait_fairweather }
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { evh_village_elder }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+	# ------------------------------------------------------------
+	# FINN: Fairweather's son. Only electable via the Fairweather route.
+	# ------------------------------------------------------------
+	EVH_finn = {
+		name = EVH_finn
+		portraits = {
+			civilian = { large = GFX_evh_portrait_finn }
+		}
+		country_leader = {
+			ideology = liberalism
+			traits = { evh_restless_heir }
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+	# ------------------------------------------------------------
+	# COMMANDER PLACEHOLDER: rename or replace as you like
+	# ------------------------------------------------------------
+	EVH_head_forester = {
+		name = EVH_head_forester
+		portraits = {
+			army = { small = GFX_evh_portrait_forester_small }
+		}
+		corps_commander = {
+			skill = 2
+			attack_skill = 2
+			defense_skill = 3
+			planning_skill = 2
+			logistics_skill = 3
+		}
+	}
+}
