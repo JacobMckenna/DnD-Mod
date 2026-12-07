@@ -35,7 +35,7 @@ state = {
 		buildings = {
 			infrastructure = 5
 			arms_factory = 8
-			industrial_complex = 8
+			# industrial_complex = 8
 		}
 	}
 	manpower = 34935

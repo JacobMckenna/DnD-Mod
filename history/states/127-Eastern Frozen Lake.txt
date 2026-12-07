@@ -1,19 +1,25 @@
-state={
-	id=127
-	name="STATE_127"
-	provinces={
-		213 397 786 1952 2979 3117 3308 3330 
+state = {
+	id = 127
+	name = "STATE_127"
+	provinces = {
+		213
+		397
+		786
+		1952
+		2979
+		3117
+		3308
+		3330
 	}
 	history = {
 		buildings = {
 			infrastructure = 1
 			arms_factory = 1
-			industrial_complex = 1
+			# industrial_complex = 1
 		}
 	}
-
-	manpower=194
-	buildings_max_level_factor=1.000
-	state_category=pastoral
-	local_supplies=0.000
+	manpower = 194
+	buildings_max_level_factor = 1
+	state_category = pastoral
+	local_supplies = 0
 }

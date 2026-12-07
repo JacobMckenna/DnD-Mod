@@ -1,19 +1,18 @@
-state={
-	id=49
-	name="STATE_49"
-	provinces={
-		2321 
+state = {
+	id = 49
+	name = "STATE_49"
+	provinces = {
+		2321
 	}
 	history = {
 		buildings = {
 			infrastructure = 1
 			arms_factory = 1
-			industrial_complex = 1
+			# industrial_complex = 1
 		}
 	}
-
-	manpower=695
-	buildings_max_level_factor=1.000
-	state_category=small_island
-	local_supplies=0.000
+	manpower = 695
+	buildings_max_level_factor = 1
+	state_category = small_island
+	local_supplies = 0
 }

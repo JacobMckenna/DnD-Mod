@@ -21,9 +21,9 @@ ideas = {
             removal_cost = -1
             modifier = {
                 production_speed_buildings_factor = 0.05
-                forest_attack_factor = 0.1
-                forest_defence_factor = 0.1
-                forest_movement_factor = 0.1
+                # forest_attack_factor = 0.1
+                # forest_defence_factor = 0.1
+                # forest_movement_factor = 0.1
             }
         }
         evh_gov_griswold = {
@@ -67,7 +67,7 @@ ideas = {
             removal_cost = -1
             modifier = {
                 army_speed_factor = 0.05
-                forest_movement_factor = 0.15
+                # forest_movement_factor = 0.15
             }
         }
         evh_timber_boom = {
@@ -88,15 +88,15 @@ ideas = {
         evh_woodsmens_militia = {
             removal_cost = -1
             modifier = {
-                forest_attack_factor = 0.1
-                forest_defence_factor = 0.1
+                # forest_attack_factor = 0.1
+                # forest_defence_factor = 0.1
             }
         }
         evh_ironbark_ambush = {
             removal_cost = -1
             modifier = {
-                forest_attack_factor = 0.2
-                forest_defence_factor = 0.2
+                # forest_attack_factor = 0.2
+                # forest_defence_factor = 0.2
                 army_defence_factor = 0.05
                 dig_in_speed_factor = 0.1
             }
@@ -105,8 +105,8 @@ ideas = {
             removal_cost = -1
             modifier = {
                 stability_factor = 0.05
-                forest_attack_factor = 0.1
-                forest_defence_factor = 0.1
+                # forest_attack_factor = 0.1
+                # forest_defence_factor = 0.1
                 industrial_capacity_factory = 0.05
                 production_speed_buildings_factor = 0.05
             }
@@ -123,7 +123,7 @@ ideas = {
             modifier = {
                 army_defence_factor = 0.05
                 experience_gain_army_factor = 0.1
-                forest_defence_factor = 0.1
+                # forest_defence_factor = 0.1
             }
         }
         evh_circle_of_keepers = {
@@ -200,7 +200,7 @@ ideas = {
             removal_cost = -1
             modifier = {
                 stability_factor = 0.08
-                forest_defence_factor = 0.1
+                # forest_defence_factor = 0.1
             }
         }
         evh_heartwood_harvest = {
@@ -245,7 +245,7 @@ ideas = {
             modifier = {
                 research_speed_factor = 0.15
                 army_speed_factor = 0.15
-                forest_movement_factor = 0.15
+                # forest_movement_factor = 0.15
                 stability_factor = -0.05
             }
         }
@@ -254,7 +254,7 @@ ideas = {
             modifier = {
                 stability_factor = 0.1
                 army_defence_factor = 0.15
-                forest_defence_factor = 0.25
+                # forest_defence_factor = 0.25
                 political_power_factor = -0.1
             }
         }

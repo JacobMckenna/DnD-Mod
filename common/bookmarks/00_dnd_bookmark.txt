@@ -1,0 +1,17 @@
+bookmarks = {
+    bookmark = {
+        name = "GATHERING_STORM_NAME"
+        desc = "GATHERING_STORM_DESC"
+        date = 1936.1.1.12
+        picture = "GFX_select_date_1936"
+        default_country = "EVH"
+        default = yes
+
+        "EVH" = {
+            history = "EVH_GATHERING_STORM_DESC"
+            ideology = neutrality
+            ideas = {}
+            focuses = {}
+        }
+    }
+}

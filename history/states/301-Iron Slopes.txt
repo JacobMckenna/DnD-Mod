@@ -1,19 +1,37 @@
-state={
-	id=301
-	name="STATE_301"
-	provinces={
-		303 414 552 590 943 956 968 1476 1522 1775 1850 2165 2220 2871 3102 3423 3444 3470 3480 3505 
+state = {
+	id = 301
+	name = "STATE_301"
+	provinces = {
+		303
+		414
+		552
+		590
+		943
+		956
+		968
+		1476
+		1522
+		1775
+		1850
+		2165
+		2220
+		2871
+		3102
+		3423
+		3444
+		3470
+		3480
+		3505
 	}
 	history = {
 		buildings = {
 			infrastructure = 1
 			arms_factory = 1
-			industrial_complex = 1
+			# industrial_complex = 1
 		}
 	}
-
-	manpower=306
-	buildings_max_level_factor=1.000
-	state_category=pastoral
-	local_supplies=0.000
+	manpower = 306
+	buildings_max_level_factor = 1
+	state_category = pastoral
+	local_supplies = 0
 }

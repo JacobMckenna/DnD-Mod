@@ -1,23 +1,27 @@
-state={
-	id=26
-	name="STATE_26"
-	provinces={
-		811 927 2016 2367 2926 3121 3518 
+state = {
+	id = 26
+	name = "STATE_26"
+	provinces = {
+		811
+		927
+		2016
+		2367
+		2926
+		3121
+		3518
 	}
 	history = {
 		buildings = {
 			infrastructure = 4
 			arms_factory = 4
-			industrial_complex = 4
+			# industrial_complex = 4
 		}
 		owner = EVH
 		add_core_of = EVH
-
 		# victory_points = { 9904 40 } #Rome
 	}
-
-	manpower=8445
-	buildings_max_level_factor=1.000
-	state_category=town
-	local_supplies=0.000
+	manpower = 8445
+	buildings_max_level_factor = 1
+	state_category = town
+	local_supplies = 0
 }

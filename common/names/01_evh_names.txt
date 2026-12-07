@@ -1,0 +1,10 @@
+EVH = {
+    male = {
+        names = { "Arthur" "Rowan" "Alder" "Bram" "Caleb" "Gideon" "Silas" "Tobias" }
+    }
+    female = {
+        names = { "Clara" "Hazel" "Iris" "Mabel" "Nora" "Willa" "Beatrice" "Evelyn" }
+    }
+    surnames = { "Griswold" "Fairweather" "Oakley" "Thorne" "Bramble" "Ashford" "Miller" }
+    callsigns = { "Hawk" "Owl" "Fox" "Badger" "Pine" }
+}

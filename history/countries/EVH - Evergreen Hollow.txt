@@ -2,9 +2,9 @@
 # SETUP STEP: change "capital" to the state ID of Evergreen Hollow
 # (see README.md for how to pick/make a state for it).
 ##############################################################
-capital = 1
+capital = 26
 
-oob = "EVH_1936"
+set_oob = "EVH_1936"
 
 set_research_slots = 2
 set_stability = 0.60
@@ -38,7 +38,7 @@ add_ideas = {
 set_country_flag = evh_governor_griswold
 
 # Griswold is the sitting governor at game start (change here if you prefer a different start)
-promote_character = EVH_griswold
-
 recruit_character = EVH_head_forester
+recruit_character = EVH_griswold
 
+promote_character = EVH_griswold

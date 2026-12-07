@@ -1,19 +1,23 @@
-state={
-	id=299
-	name="STATE_299"
-	provinces={
-		630 874 1099 2566 3530 3536 
+state = {
+	id = 299
+	name = "STATE_299"
+	provinces = {
+		630
+		874
+		1099
+		2566
+		3530
+		3536
 	}
 	history = {
 		buildings = {
 			infrastructure = 0
 			arms_factory = 0
-			industrial_complex = 0
+			# industrial_complex = 0
 		}
 	}
-
-	manpower=325
-	buildings_max_level_factor=1.000
-	state_category=tiny_island
-	local_supplies=0.000
+	manpower = 325
+	buildings_max_level_factor = 1
+	state_category = tiny_island
+	local_supplies = 0
 }

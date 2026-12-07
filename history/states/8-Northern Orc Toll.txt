@@ -1,19 +1,33 @@
-state={
-	id=8
-	name="STATE_8"
-	provinces={
-		1181 1397 2098 2173 2366 2596 2599 2740 3135 3572 3580 3583 3585 3588 3589 3608 
+state = {
+	id = 8
+	name = "STATE_8"
+	provinces = {
+		1181
+		1397
+		2098
+		2173
+		2366
+		2596
+		2599
+		2740
+		3135
+		3572
+		3580
+		3583
+		3585
+		3588
+		3589
+		3608
 	}
 	history = {
 		buildings = {
 			infrastructure = 2
 			arms_factory = 2
-			industrial_complex = 2
+			# industrial_complex = 2
 		}
 	}
-
-	manpower=2224
-	buildings_max_level_factor=1.000
-	state_category=rural
-	local_supplies=0.000
+	manpower = 2224
+	buildings_max_level_factor = 1
+	state_category = rural
+	local_supplies = 0
 }
